@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poolside</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        background-color: #1A1A1A;
+        padding: 3%;
+        display: flex;
+        gap: 100px;
+        font-family: monospace;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        padding-left: 10%;
+    }
+
+    .foundation {
+        position: absolute;
+        top: 90%;
+        left: 50%;
+        color: white;
+        font-family: sans-serif;
+        font-weight: 100;
+        font-size: 18px;
+    }
+
+    .p {
+        width: 500px;
+    }
+
+    .im {
+        padding: 5px;
+    }
+
+    .on,
+    .tw,
+    .th {
+        display: flex;
+    }
+
+    .on,
+    .tw {
+        border-bottom: 1px solid white;
+    }
+
+    .third-sixth {
+        text-align: left;
+    }
+
+    .third-first,
+    .third-third,
+    .third-fifth {
+        border-right: 1px solid white;
+    }
+
+    .third {
+        color: white;
+        text-align: center;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid white;
+    }
+
+    .third-first,
+    .third-second,
+    .third-third,
+    .third-fourth,
+    .third-fifth,
+    .third-sixth {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .imp {
+        background-color: #BCF5FF;
+        position: absolute;
+        inset: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: fit-content;
+        text-transform: uppercase;
+    }
+
+    .icon-arrow {
+        width: 16px;
+    }
+
+    .xs,
+    .m1 {
+        background-color: black;
+        color: #BCF5FF;
+        padding: 5px;
+        border-radius: 25px;
+    }
+
+    .right-side {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .start,
+    .intro {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-left: 1px solid black;
+        padding: 5px;
+    }
+
+    .webuild {
+        position: absolute;
+        top: 10%;
+        left: 5%;
+        color: white;
+        font-family: sans-serif;
+        font-weight: 100;
+        font-size: 50px;
+    }
+
+    .second-video {
+        width: 50%;
+    }
+
+    .first-video {
+        width: 99.9%;
+        display: block;
+    }
+
+    .first {
+        border: 1px solid white;
+        position: relative;
+    }
+
+    nav {
+        position: fixed;
+        z-index: 10;
+        width: 10%;
+        display: flex;
+        flex-direction: column;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 16px;
+        gap: 20px;
+    }
+
+    .second {
+        color: white;
+        font-family: sans-serif;
+        display: flex;
+    }
+
+    .three {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .two {
+        display: flex;
+        font-size: 14px;
+        font-weight: 100;
+    }
+
+    .nav-text {
+        margin: 0;
+        cursor: pointer;
+        width: fit-content;
+        color: white;
+        background-image: linear-gradient(#BCF5FF, #BCF5FF);
+        background-size: 0% 100%;
+        background-repeat: no-repeat;
+        transition: background-size 0.1s ease;
+    }
+
+    .nav-text:hover {
+        background-size: 100% 100%;
+        color: #1A1A1A;
+    }
+</style>
+
+<body>
+    <nav>
+        <p class="nav-text">Poolside</p>
+        <p class="nav-text">Models</p>
+        <p class="nav-text">Products</p>
+        <p class="nav-text">Enterprise</p>
+        <p class="nav-text">Government</p>
+        <p class="nav-text">Careers</p>
+        <p class="nav-text">Blog</p>
+    </nav>
+    <main>
+        <div class="first">
+            <video src="./proton-desktop.mp4" class="first-video" autoplay loop muted></video>
+            <div class="imp">
+                <p class="im">!Important</p>
+                <div class="right-side">
+                    <div class="start">
+                        <img src="right-arrow.png" class="icon-arrow">
+                        <p>Start using poolside</p>
+                    </div>
+                    <div class="intro">
+                        <img src="right-arrow.png" class="icon-arrow">
+                        <p>Introducing laguna</p>
+                        <div class="xs">XS.2</div>
+                        <div class="m1">M.1</div>
+                    </div>
+                </div>
+            </div>
+            <h1 class="webuild">We build the models. <br> You build the future.</h1>
+            <p class="foundation">Foundation models for long horizon work - staring with software agents.</p>
+        </div>
+        <div class="second">
+            <div class="three">
+                <h1 class="build">We build foundation models to transform how work gets done.</h1>
+                <div class="two">
+                    <h2>We are a frontier lab focused on building the most capable Foundation Models, agents and
+                        enterprise systems to deploy them.
+                        Our mission is for artificial general intelligence to drive abundance for humanity.
+                    </h2>
+                    <h2>This work begins in the highest-consequence environments—enterprises—where Poolside is being
+                        battle-tested daily.
+                        Helping enterprises become agentic organizations by mobilizing the most important technological
+                        development of our lifetimes. Starting with software.
+                    </h2>
+                </div>
+            </div>
+            <video class="second-video" src="./cube.mp4" autoplay loop muted></video>
+        </div>
+        <div class="third">
+            <div class="on">
+                <div class="third-first">
+                    <h1>Foundational AI, built and battle-hardened for enterprise.</h1>
+                </div>
+                <div class="third-second">
+                    <video class="p" src="./agents.mp4" loop autoplay muted></video>
+                    <h3>Agents and Multi-Agent Orchestration</h3>
+                    <p>Single and multi-agent systems that can plan, use tools and execute in sandboxed environments.
+                        Governed by policies and end-to-end traces.</p>
+                </div>
+            </div>
+            <div class="tw">
+                <div class="third-third">
+                    <video class="p" src="./web-experiences.mp4" loop autoplay muted></video>
+                    <h3>Developer Surfaces</h3>
+                    <p>Agents, TUI, IDE extensions, binaries and workflows that move with your engineers.</p>
+                </div>
+                <div class="third-fourth">
+                    <video class="p" src="videos/api.mp4" loop autoplay muted></video>
+                    <h3>Data and Knowledge</h3>
+                    <p>Connectors to repositories, databases, data warehouses and private corpora within strict
+                        boundaries.</p>
+                </div>
+            </div>
+            <div class="th">
+                <div class="third-fifth">
+                    <video class="p" src="./ide.mp4" loop autoplay muted></video>
+                    <h3>Foundation Models</h3>
+                    <p>Poolside Foundation Models deployed in your environment. Measured against evaluations created
+                        together with you.</p>
+                </div>
+                <div class="third-sixth">
+                    <h2>Delivering intelligence across your development ecosystem - from IDE to terminal, agents to
+                        custom applications.</h2>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script>
+        const video = document.querySelectorAll('video')
+
+        video.forEach((video) => {
+            video.addEventListener('click', function () {
+                if (video.paused) {
+                    video.play()
+                } else {
+                    video.pause()
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>
